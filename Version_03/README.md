@@ -67,4 +67,4 @@ Use Case, Activity, Sequence and Data Flow diagrams are in the `diagrams/` folde
 ## Team
 
 - Kirollos Remon: database, logic, tests
-- (friend name): UI, diagrams, demo
+- Mark Joseph: UI, diagrams, demo
